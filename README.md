@@ -1,6 +1,6 @@
 Hi, I'm Asfiya A
 
-BCA graduate (2026) | CGPA: 88%
+BCA graduate (2026) | CGPA: 80%
 Tamil Nadu, India | Open to Data Science & Data Analytics roles in Bengaluru and Chennai
 
 Technical Skills
